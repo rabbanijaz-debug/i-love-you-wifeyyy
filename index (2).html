@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Sirf Meri Wifeeeeyyyyyyyyyyy Ke Liye 💖✨</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--obsidian:#070306;--velvet-wine:#240715;--dark-plum:#380b20;--candle-gold:#e8be76;--rose-crimson:#9e1436;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;padding:0;font-family:'Plus Jakarta Sans',sans-serif;background:radial-gradient(ellipse at 50% 15%,rgba(110,18,48,.36) 0%,rgba(28,5,16,.72) 48%,rgba(6,2,5,.98) 100%),#070306;color:#f8e8ef;min-height:100vh;overflow-x:hidden}
+.font-editorial{font-family:'Cormorant Garamond',serif}
+.page-view{display:none;opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+.page-view.active{display:flex;opacity:1;transform:translateY(0)}
+.luxury-panel{background:linear-gradient(155deg,rgba(35,8,21,.88) 0%,rgba(13,3,9,.95) 100%);border:1px solid rgba(232,190,118,.24);box-shadow:0 24px 64px rgba(0,0,0,.82),0 0 40px rgba(136,19,55,.14),inset 0 1px 0 rgba(255,235,210,.12);backdrop-filter:blur(16px)}
+.btn-luxury{background:linear-gradient(135deg,#6e0f29 0%,#9b163b 52%,#640c24 100%);border:1px solid rgba(232,190,118,.45);box-shadow:0 10px 28px rgba(128,14,46,.45),inset 0 1px 0 rgba(255,240,220,.22);transition:transform .28s cubic-bezier(.34,1.56,.64,1),box-shadow .28s ease,border-color .28s ease}
+.btn-luxury:hover{transform:translateY(-2px);border-color:rgba(246,213,152,.72);box-shadow:0 14px 34px rgba(159,18,57,.58)}
+.btn-luxury:active{transform:scale(.97)}
+.envelope-scene{perspective:1400px}
+.envelope-shell{position:relative;width:100%;max-width:400px;height:268px;border-radius:20px;background:linear-gradient(165deg,#3a0719 0%,#1c040d 100%);border:1px solid rgba(232,190,118,.36);box-shadow:0 28px 65px rgba(0,0,0,.88),0 0 45px rgba(136,19,55,.2);animation:envelopeBreath 4.2s ease-in-out infinite}
+.envelope-shell.is-open{animation:none}
+.envelope-lid{position:absolute;top:0;left:0;width:100%;height:56%;background:linear-gradient(180deg,#520b23 0%,#2b0512 100%);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .9s cubic-bezier(.36,.07,.19,.97);z-index:20;border-top-left-radius:19px;border-top-right-radius:19px}
+.envelope-shell.is-open .envelope-lid{transform:rotateX(178deg);z-index:2}
+.envelope-front-fold{position:absolute;inset:0;background:linear-gradient(180deg,rgba(66,10,29,.25) 0%,#240410 100%);clip-path:polygon(0 100%,0 36%,50% 72%,100% 36%,100% 100%);border-bottom-left-radius:19px;border-bottom-right-radius:19px;z-index:15;pointer-events:none}
+@keyframes envelopeBreath{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes letterUnfold{0%{opacity:0;transform:translateY(28px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.letter-card-enter{animation:letterUnfold .85s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes leftWingBeat{0%,100%{transform:rotateY(0)}50%{transform:rotateY(62deg)}}
+@keyframes rightWingBeat{0%,100%{transform:rotateY(0)}50%{transform:rotateY(-62deg)}}
+.wing-l{transform-origin:100px 100px;animation:leftWingBeat .28s ease-in-out infinite}
+.wing-r{transform-origin:100px 100px;animation:rightWingBeat .28s ease-in-out infinite}
+.perched-flutter .wing-l,.perched-flutter .wing-r{animation-duration:.82s}
+#butterflyNode{transition:top 1.9s cubic-bezier(.32,.72,0,1),left 1.9s cubic-bezier(.32,.72,0,1),transform 1.9s cubic-bezier(.32,.72,0,1)}
+@keyframes bubuImpact{0%{transform:scale(1,1) rotate(0)}25%{transform:scale(1.12,.9) rotate(-4deg)}55%{transform:scale(.93,1.09) rotate(4deg)}80%{transform:scale(1.03,.97) rotate(-1.5deg)}100%{transform:scale(1,1) rotate(0)}}
+.bubu-impact{animation:bubuImpact .36s ease-out}
+@keyframes felineRest{0%,100%{transform:scale(1,1)}50%{transform:scale(1.018,.99)}}
+@keyframes felinePurrRumble{0%,100%{transform:translate(0,0) scale(1.015)}50%{transform:translate(1px,-.8px) scale(1.018)}}
+.feline-rest{animation:felineRest 3.8s ease-in-out infinite}
+.feline-purr{animation:felinePurrRumble .14s linear infinite}
+@keyframes chestFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.chest-float{animation:chestFloat 3s ease-in-out infinite}
+.soft-scroll::-webkit-scrollbar{width:5px}
+.soft-scroll::-webkit-scrollbar-track{background:rgba(255,255,255,.03);border-radius:999px}
+.soft-scroll::-webkit-scrollbar-thumb{background:rgba(232,190,118,.3);border-radius:999px}
+input[type="text"]{user-select:text;-webkit-user-select:text}
+</style>
+</head>
+<body class="relative flex flex-col items-center justify-center min-h-screen px-4 py-8">
+
+<button id="soundToggle" type="button" aria-label="Sound toggle" class="fixed top-4 right-4 z-50 w-11 h-11 rounded-full luxury-panel flex items-center justify-center text-amber-200/90 hover:text-amber-100 transition active:scale-95">
+<svg id="soundOnIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"></path></svg>
+<svg id="soundOffIcon" class="w-5 h-5 hidden text-rose-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15" stroke-linecap="round"></line><line x1="17" y1="9" x2="23" y2="15" stroke-linecap="round"></line></svg>
+</button>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page-view active flex-col items-center justify-center w-full max-w-2xl mx-auto">
+<div id="envelopeStage" class="flex flex-col items-center justify-center w-full py-6">
+<div class="mb-5 px-4 py-1.5 rounded-full luxury-panel text-xs sm:text-sm tracking-wide text-amber-200 font-medium">Sirf aapke liye meri jaan 💖✨</div>
+<div class="envelope-scene w-full flex justify-center px-2">
+<div id="envelopeShell" onclick="openEnvelope()" class="envelope-shell flex flex-col items-center justify-between p-6 cursor-pointer">
+<div class="envelope-lid"></div>
+<div class="envelope-front-fold"></div>
+<div class="relative z-30 text-center mt-5">
+<h1 class="font-editorial text-2xl sm:text-3xl font-bold text-amber-200 tracking-wide">Meri wifeeeeyyyyyyyyyyy ke liye 💕🫠</h1>
+<p class="text-pink-200/90 text-sm sm:text-base mt-1 font-medium">Meri princess meri jannu 💝✨</p>
+</div>
+<button type="button" class="relative z-30 mb-1 px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-900 via-rose-800 to-rose-900 border border-amber-300/50 text-amber-100 text-sm sm:text-base font-semibold tracking-wide shadow-lg">Yahan dabao kholne ke liye 💖</button>
+</div>
+</div>
+</div>
+<div id="letterStage" class="hidden w-full flex-col items-center">
+<div class="luxury-panel letter-card-enter w-full rounded-3xl p-5 sm:p-8">
+<div class="flex items-center justify-between border-b border-amber-300/15 pb-3 mb-4">
+<span class="text-amber-200 font-semibold text-sm sm:text-base">Sirf aapke liye meri jaan 💖✨</span>
+<span class="text-pink-200/80 text-sm">💕🫀✨</span>
+</div>
+<div class="soft-scroll max-h-[62vh] overflow-y-auto pr-2 space-y-4 text-pink-100/95 text-sm sm:text-base leading-relaxed">
+<p class="font-editorial text-xl sm:text-2xl font-bold text-amber-200">Meri wifeeeeyyyyyyyyyyy 💕✨🫠</p>
+<p>Sachi Sachi batau to kabhi kabhi jab mai akele me sochta hu to bas yehi khayal ata hai ke aap jaisi insaan meri zindagi me ana kisi bohot bari blessing se kam nahi hai 💖🧿✨ aapki har baat me aik aesi bat hai ahhh Mai kese explain keru ke kabhi bore hone hi nahi deti 🫠💓💞 bas Mai aapko sunta hi Rahu aesa Dil kerta hai 💗🫀💖 Meri jaanu aap best hai 💝✨</p>
+<p>Aapki tareef jitni bhi karu kam lagti hai 🩷✨ aapki smile 💕💓 Aapka Malkin wala style 🫡💖 aur sab se barh kar aapka dil 🫀💗 sab kuch itna khas hai ke dil karta hai bas dekhta rahu aur sunta rahu 🫠💞 Meri princess jab gussa ho jati hai 😭 phir to Mai bhi pagl ho jata hu ke kisi Tarah aapko mana lu 😭💖 per us ke bad jab aap maan jati hai 🫂💓 muskura deti hai ya has deti hai ✨💞 to lagta hai poori duniya ki khushi wapas aa gayi hai 💖🧿 meri princess 💝💘</p>
+<p>Aap sirf meri wifeyyyy nahi hai 💕💘✨ aap meri comfort zone hai 🫂🩷 meri sab se achi dost hai 💓💖 aur wo insaan hai jis ke saath har normal din bhi best ban jata hai ✨💞 aapki care 🫀💗 aapka payaar 💘💋 aur aapka saath meri life ko bohot zyada khoobsurat aur complete banata hai 💝🧿</p>
+<p>Mai koi filmi hero ya perfect insaan hone ka claim tou nahi karta 😭😭💖 par dil se Sachi ye kehna hai ke aapki izzat 🫡💖 aapki khushi 💕✨ aur aapka pyaar 💓💘 mere liye sab se upar hai 🫀💞 aap jaisi ho bilkul waise hi mere liye best ho 💝💗 aur hamesha meri princess aur jannu hi rahe gi 🩷🫂✨</p>
+<p>Aaj subha Aapka mood Sach me Thora off lag Raha tha phir Meri princess ko gussa bhi araha tha 😭🧿 to Mai ne Socha ke Mai Aapke liye Kuch banao ga jis se Meri jaan ko Khushi ho 💝✨💓</p>
+<p>Yeh poora corner sirf aapke liye banaya hai 💖 thori funny games 💋💞 aur bohot sara pyaar 💘🫀 bas aap ab dekhe aur games khele 💕 aur bas Meri jaan smile kerna yaaawr wo is ke fees hai 😭💞 aur bhar bhar ke fees chahaiye mujhe 😭💘💝 okkieeeeee aram se dekhna okkieeee 🫂✨ aur zayda sari smile mere liye yaawr plzzzz 😭💗✨</p>
+<p class="font-editorial text-xl font-bold text-amber-200 pt-1">Aapka hubbyyyy ✨💋</p>
+</div>
+<div class="mt-6 flex justify-center">
+<button type="button" onclick="goToPage(2)" class="btn-luxury px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg tracking-wide">age chaley 💖</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="page-view flex-col items-center justify-center w-full max-w-xl mx-auto text-center">
+<div class="luxury-panel relative w-full rounded-3xl p-6 sm:p-8 flex flex-col items-center">
+<div id="butterflyRevealText" class="opacity-0 transition-opacity duration-1000 mb-3 min-h-[56px] flex items-center justify-center px-2">
+<p class="text-base sm:text-lg font-medium text-amber-200 leading-snug">Meri princess ko butterfly bhi pasand hai 💕✨ dark red roses aur dark tulips ke saath 💖🫂</p>
+</div>
+<div class="relative w-full max-w-[350px] h-[375px] flex items-center justify-center my-1">
+<svg viewBox="0 0 360 390" class="w-full h-full drop-shadow-[0_22px_38px_rgba(0,0,0,0.92)]">
+<defs>
+<radialGradient id="velvetRoseOuter" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#8b0d23"/><stop offset="55%" stop-color="#470411"/><stop offset="100%" stop-color="#190106"/></radialGradient>
+<radialGradient id="velvetRoseInner" cx="45%" cy="35%" r="65%"><stop offset="0%" stop-color="#5d0717"/><stop offset="65%" stop-color="#290209"/><stop offset="100%" stop-color="#110004"/></radialGradient>
+<linearGradient id="darkTulipLeft" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#690b28"/><stop offset="55%" stop-color="#330414"/><stop offset="100%" stop-color="#140107"/></linearGradient>
+<linearGradient id="darkTulipRight" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#560922"/><stop offset="60%" stop-color="#290310"/><stop offset="100%" stop-color="#110005"/></linearGradient>
+<linearGradient id="botanicalLeaf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1e3d2b"/><stop offset="65%" stop-color="#0f2117"/><stop offset="100%" stop-color="#060d09"/></linearGradient>
+<linearGradient id="floristPaperBack" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2b121b"/><stop offset="55%" stop-color="#16070d"/><stop offset="100%" stop-color="#0c0307"/></linearGradient>
+<linearGradient id="floristPaperFront" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#381622"/><stop offset="65%" stop-color="#1a080f"/><stop offset="100%" stop-color="#0e0307"/></linearGradient>
+<linearGradient id="silkSatin" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c1029"/><stop offset="50%" stop-color="#a61637"/><stop offset="100%" stop-color="#5c0b1e"/></linearGradient>
+</defs>
+<polygon points="74,158 180,68 286,158 216,356 144,356" fill="url(#floristPaperBack)" stroke="rgba(232,190,118,0.25)" stroke-width="1.2"/>
+<g stroke="#112419" stroke-width="4.2" stroke-linecap="round">
+<path d="M180,145 Q178,240 180,348" fill="none"/><path d="M132,162 Q152,250 174,348" fill="none"/><path d="M228,162 Q208,250 186,348" fill="none"/><path d="M108,188 Q140,268 168,348" fill="none"/><path d="M252,188 Q220,268 192,348" fill="none"/>
+</g>
+<g>
+<path d="M114,166 C74,136 68,184 128,182 Z" fill="url(#botanicalLeaf)"/><path d="M114,166 Q96,172 82,174" fill="none" stroke="#2c523c" stroke-width="1" opacity="0.6"/>
+<path d="M246,166 C286,136 292,184 232,182 Z" fill="url(#botanicalLeaf)"/><path d="M246,166 Q264,172 278,174" fill="none" stroke="#2c523c" stroke-width="1" opacity="0.6"/>
+<path d="M145,116 C112,78 148,72 162,124 Z" fill="url(#botanicalLeaf)"/><path d="M215,116 C248,78 212,72 198,124 Z" fill="url(#botanicalLeaf)"/>
+</g>
+<g transform="translate(114,114) rotate(-20)"><path d="M0,-36 C-18,-22 -24,6 -12,18 C-5,22 5,22 12,18 C24,6 18,-22 0,-36 Z" fill="url(#darkTulipLeft)" stroke="rgba(168,28,66,0.35)" stroke-width="0.9"/><path d="M0,-36 C-9,-18 -11,8 -4,20 L4,20 C11,8 9,-18 0,-36 Z" fill="url(#darkTulipRight)"/><path d="M-12,18 C-22,6 -20,-18 -8,-28 C-12,-12 -10,6 -4,19 Z" fill="#460619" opacity="0.85"/></g>
+<g transform="translate(180,92)"><path d="M0,-40 C-20,-24 -26,6 -13,20 C-5,24 5,24 13,20 C26,6 20,-24 0,-40 Z" fill="url(#darkTulipLeft)" stroke="rgba(180,32,72,0.4)" stroke-width="0.9"/><path d="M0,-40 C-10,-20 -12,8 -4,22 L4,22 C12,8 10,-20 0,-40 Z" fill="url(#darkTulipRight)"/></g>
+<g transform="translate(246,114) rotate(20)"><path d="M0,-36 C-18,-22 -24,6 -12,18 C-5,22 5,22 12,18 C24,6 18,-22 0,-36 Z" fill="url(#darkTulipRight)" stroke="rgba(168,28,66,0.35)" stroke-width="0.9"/><path d="M0,-36 C-9,-18 -11,8 -4,20 L4,20 C11,8 9,-18 0,-36 Z" fill="url(#darkTulipLeft)"/></g>
+<g transform="translate(92,174) rotate(-35)"><path d="M0,-34 C-17,-20 -22,6 -11,17 C-4,21 4,21 11,17 C22,6 17,-20 0,-34 Z" fill="url(#darkTulipLeft)"/><path d="M0,-34 C-8,-16 -10,7 -3,18 L3,18 C10,7 8,-16 0,-34 Z" fill="url(#darkTulipRight)"/></g>
+<g transform="translate(268,174) rotate(35)"><path d="M0,-34 C-17,-20 -22,6 -11,17 C-4,21 4,21 11,17 C22,6 17,-20 0,-34 Z" fill="url(#darkTulipRight)"/><path d="M0,-34 C-8,-16 -10,7 -3,18 L3,18 C10,7 8,-16 0,-34 Z" fill="url(#darkTulipLeft)"/></g>
+<g transform="translate(180,152)"><circle r="35" fill="url(#velvetRoseOuter)"/><path d="M-28,-8 C-34,-28 -4,-38 20,-24 C36,-12 30,22 4,30 C-22,34 -34,12 -28,-8 Z" fill="url(#velvetRoseOuter)" stroke="#6e091b" stroke-width="0.8"/><path d="M-20,-6 C-24,-22 2,-28 16,-16 C26,-6 20,16 0,21 C-18,23 -25,8 -20,-6 Z" fill="url(#velvetRoseInner)" stroke="#8b0d23" stroke-width="0.75"/><path d="M-12,-4 C-14,-16 4,-20 11,-10 C17,-2 12,11 0,14 C-11,15 -15,5 -12,-4 Z" fill="#210107" stroke="#a6132c" stroke-width="0.7"/><path d="M-5,-2 C-6,-9 3,-11 6,-5 C9,0 6,6 0,7 C-6,8 -7,3 -5,-2 Z" fill="#120003"/></g>
+<g transform="translate(132,164)"><circle r="30" fill="url(#velvetRoseOuter)"/><path d="M-24,-7 C-28,-24 -2,-32 17,-20 C30,-10 25,18 3,25 C-18,28 -28,10 -24,-7 Z" fill="url(#velvetRoseInner)" stroke="#730a1d" stroke-width="0.75"/><path d="M-14,-4 C-16,-16 3,-19 10,-10 C15,-3 11,10 0,13 C-10,14 -14,4 -14,-4 Z" fill="#1e0106" stroke="#961028" stroke-width="0.7"/></g>
+<g transform="translate(228,164)"><circle r="30" fill="url(#velvetRoseOuter)"/><path d="M-24,-7 C-28,-24 -2,-32 17,-20 C30,-10 25,18 3,25 C-18,28 -28,10 -24,-7 Z" fill="url(#velvetRoseInner)" stroke="#730a1d" stroke-width="0.75"/><path d="M-14,-4 C-16,-16 3,-19 10,-10 C15,-3 11,10 0,13 C-10,14 -14,4 -14,-4 Z" fill="#1e0106" stroke="#961028" stroke-width="0.7"/></g>
+<g transform="translate(152,204)"><circle r="28" fill="url(#velvetRoseOuter)"/><path d="M-21,-6 C-25,-22 -2,-29 15,-18 C27,-9 22,17 2,23 C-16,25 -25,9 -21,-6 Z" fill="url(#velvetRoseInner)" stroke="#6e091b" stroke-width="0.75"/><path d="M-11,-3 C-13,-14 2,-17 8,-9 C13,-2 9,9 0,11 C-9,12 -12,4 -11,-3 Z" fill="#1b0106"/></g>
+<g transform="translate(208,204)"><circle r="28" fill="url(#velvetRoseOuter)"/><path d="M-21,-6 C-25,-22 -2,-29 15,-18 C27,-9 22,17 2,23 C-16,25 -25,9 -21,-6 Z" fill="url(#velvetRoseInner)" stroke="#6e091b" stroke-width="0.75"/><path d="M-11,-3 C-13,-14 2,-17 8,-9 C13,-2 9,9 0,11 C-9,12 -12,4 -11,-3 Z" fill="#1b0106"/></g>
+<polygon points="88,208 180,250 272,208 216,358 144,358" fill="url(#floristPaperFront)" stroke="rgba(232,190,118,0.3)" stroke-width="1.2"/>
+<polygon points="88,208 180,250 158,358 144,358" fill="rgba(255,255,255,0.025)"/>
+<g transform="translate(180,274)"><path d="M0,0 C-30,-20 -46,7 -9,9 Z" fill="url(#silkSatin)" stroke="rgba(232,190,118,0.45)" stroke-width="0.7"/><path d="M0,0 C30,-20 46,7 9,9 Z" fill="url(#silkSatin)" stroke="rgba(232,190,118,0.45)" stroke-width="0.7"/><path d="M-5,6 L-22,52 L-9,48 L0,9 Z" fill="#59091c"/><path d="M5,6 L22,52 L9,48 L0,9 Z" fill="#6e0c24"/><rect x="-8" y="-5" width="16" height="13" rx="4" fill="#8f1230" stroke="rgba(232,190,118,0.65)" stroke-width="0.8"/></g>
+</svg>
+<div id="butterflyNode" onclick="reFlutterButterfly()" style="top:14px;left:50%;transform:translateX(-50%) scale(1.12);" class="absolute z-30 w-24 h-24 cursor-pointer">
+<svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_8px_18px_rgba(244,114,182,0.45)]">
+<defs>
+<linearGradient id="bfUpperWing" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="38%" stop-color="#a855f7"/><stop offset="72%" stop-color="#ec4899"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="bfLowerWing" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f43f5e"/><stop offset="50%" stop-color="#6366f1"/><stop offset="100%" stop-color="#10b981"/></linearGradient>
+</defs>
+<g class="wing-l"><path d="M100,96 C66,28 14,36 24,88 C31,116 72,112 100,102 Z" fill="url(#bfUpperWing)" stroke="#fde68a" stroke-width="1.6"/><path d="M100,104 C62,114 32,146 56,169 C76,184 95,146 100,115 Z" fill="url(#bfLowerWing)" stroke="#fde68a" stroke-width="1.4"/><circle cx="52" cy="70" r="6.5" fill="#fef08a" opacity="0.85"/><circle cx="67" cy="143" r="4.5" fill="#a5f3fc" opacity="0.85"/></g>
+<g class="wing-r"><path d="M100,96 C134,28 186,36 176,88 C169,116 128,112 100,102 Z" fill="url(#bfUpperWing)" stroke="#fde68a" stroke-width="1.6"/><path d="M100,104 C138,114 168,146 144,169 C124,184 105,146 100,115 Z" fill="url(#bfLowerWing)" stroke="#fde68a" stroke-width="1.4"/><circle cx="148" cy="70" r="6.5" fill="#fef08a" opacity="0.85"/><circle cx="133" cy="143" r="4.5" fill="#a5f3fc" opacity="0.85"/></g>
+<ellipse cx="100" cy="105" rx="3.8" ry="23" fill="#18122b" stroke="#fde68a" stroke-width="0.9"/>
+<path d="M98,82 Q88,62 79,60" fill="none" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M102,82 Q112,62 121,60" fill="none" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+</div>
+</div>
+<button type="button" onclick="goToPage(3)" class="btn-luxury mt-4 px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg tracking-wide">age chaley 💖</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="page-view flex-col items-center justify-center w-full max-w-2xl mx-auto">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="giftIcon" viewBox="0 0 64 64"><rect x="11" y="25" width="42" height="30" rx="5" fill="#7f102b" stroke="#e8be76" stroke-width="1.5"/><rect x="7" y="17" width="50" height="10" rx="4" fill="#9e1436" stroke="#e8be76" stroke-width="1.5"/><rect x="28" y="17" width="8" height="38" fill="#e8be76"/><path d="M32,17 C22,6 13,13 25,17 Z" fill="#e8be76"/><path d="M32,17 C42,6 51,13 39,17 Z" fill="#e8be76"/></symbol></defs></svg>
+
+<div id="gameGifts" class="luxury-panel w-full rounded-3xl p-5 sm:p-8 flex flex-col items-center text-center">
+<div class="mb-2 px-4 py-1.5 rounded-full bg-rose-950/75 border border-amber-300/30 text-amber-200 text-sm sm:text-base font-semibold">you have to open all off the gifts 💖✨</div>
+<p id="giftProgressLabel" class="text-pink-200/80 text-xs sm:text-sm mb-5">0 / 4 💝</p>
+<div class="grid grid-cols-2 gap-4 w-full max-w-md">
+<div id="giftItem0" onclick="revealGift(0)" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-rose-950/90 to-black/75 border border-amber-300/30 hover:border-amber-300/60 transition flex flex-col items-center justify-center min-h-[150px]">
+<div class="gift-front flex flex-col items-center"><svg class="w-12 h-12 mb-2"><use href="#giftIcon"/></svg><span class="text-amber-200 font-semibold text-sm">Gift 1 💝</span></div>
+<div class="gift-back hidden text-xs sm:text-sm text-pink-100 leading-snug">Congratulations meri princess 💕✨ aapne sab se pehle khola aur aapko mile aapke hubbyyyy 💝💋 ab bhaag nahi sakti meri wifeyyyy 🫠💖</div>
+</div>
+<div id="giftItem1" onclick="revealGift(1)" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-rose-950/90 to-black/75 border border-amber-300/30 hover:border-amber-300/60 transition flex flex-col items-center justify-center min-h-[150px]">
+<div class="gift-front flex flex-col items-center"><svg class="w-12 h-12 mb-2"><use href="#giftIcon"/></svg><span class="text-amber-200 font-semibold text-sm">Gift 2 💝</span></div>
+<div class="gift-back hidden text-xs sm:text-sm text-pink-100 leading-snug">Areyyy dubara khol liya 🫠💓 yahan bhi nikle aapke hubbyyyy hi 💘✨ meri jaanu ko itna pasand aagaye kya 😭💖</div>
+</div>
+<div id="giftItem2" onclick="revealGift(2)" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-rose-950/90 to-black/75 border border-amber-300/30 hover:border-amber-300/60 transition flex flex-col items-center justify-center min-h-[150px]">
+<div class="gift-front flex flex-col items-center"><svg class="w-12 h-12 mb-2"><use href="#giftIcon"/></svg><span class="text-amber-200 font-semibold text-sm">Gift 3 💝</span></div>
+<div class="gift-back hidden text-xs sm:text-sm text-pink-100 leading-snug">Teesra bhi khol liya meri wifeyyyy 💖💞 result same hi hai aapke hubbyyyy unlimited edition 💝🫡</div>
+</div>
+<div id="giftItem3" onclick="revealGift(3)" class="cursor-pointer rounded-2xl p-4 bg-gradient-to-br from-rose-950/90 to-black/75 border border-amber-300/30 hover:border-amber-300/60 transition flex flex-col items-center justify-center min-h-[150px]">
+<div class="gift-front flex flex-col items-center"><svg class="w-12 h-12 mb-2"><use href="#giftIcon"/></svg><span class="text-amber-200 font-semibold text-sm">Gift 4 💝</span></div>
+<div class="gift-back hidden text-xs sm:text-sm text-pink-100 leading-snug">Aakhri bhi open hogaya ✨💗 yahan bhi aapke hubbyyyy hi hai meri princess hamesha ke liye 🫂💕</div>
+</div>
+</div>
+<button id="giftsNextBtn" type="button" onclick="switchSubGame('gameQuiz')" class="hidden btn-luxury mt-6 px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg tracking-wide">age chaley 💖✨</button>
+</div>
+
+<div id="gameQuiz" class="hidden luxury-panel w-full rounded-3xl p-5 sm:p-8 flex-col items-center">
+<h2 class="font-editorial text-2xl sm:text-3xl font-bold text-amber-200 text-center mb-4">Meri princess ke sawal 💖✨</h2>
+<div id="quizList" class="soft-scroll w-full max-h-[58vh] overflow-y-auto pr-1 space-y-4"></div>
+<button id="quizNextBtn" type="button" onclick="switchSubGame('gameCat')" class="hidden btn-luxury mt-5 px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg tracking-wide">age chaley 💖</button>
+</div>
+
+<div id="gameCat" class="hidden luxury-panel w-full rounded-3xl p-6 sm:p-8 flex-col items-center text-center">
+<p class="text-amber-200 text-base sm:text-lg font-medium mb-4">Meri wifeyyyy zara cat ko pyaar karein 🫠💖 relax ho jayein ge ✨</p>
+<div id="catPetSurface" class="relative w-full max-w-[350px] h-[255px] flex items-center justify-center rounded-3xl bg-gradient-to-b from-stone-900/60 via-rose-950/35 to-black/75 border border-amber-300/20 p-3 cursor-pointer overflow-hidden" style="touch-action:none">
+<div id="catLocalGlow" class="pointer-events-none absolute inset-0"></div>
+<svg id="lifelikeCatSvg" viewBox="0 0 360 240" class="w-full h-full feline-rest drop-shadow-[0_14px_28px_rgba(0,0,0,0.92)]">
+<defs>
+<radialGradient id="felineCushion" cx="50%" cy="55%" r="55%"><stop offset="0%" stop-color="#3b1224"/><stop offset="68%" stop-color="#19060f"/><stop offset="100%" stop-color="#080205"/></radialGradient>
+<linearGradient id="goldenCoatMain" x1="15%" y1="10%" x2="85%" y2="90%"><stop offset="0%" stop-color="#e5a967"/><stop offset="35%" stop-color="#c47c3c"/><stop offset="72%" stop-color="#8b4e1e"/><stop offset="100%" stop-color="#522a0d"/></linearGradient>
+<linearGradient id="goldenCoatHighlight" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f3c58f"/><stop offset="100%" stop-color="#b56e32"/></linearGradient>
+<linearGradient id="warmCreamFur" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fae5ca"/><stop offset="65%" stop-color="#dfb07c"/><stop offset="100%" stop-color="#b87c45"/></linearGradient>
+<linearGradient id="innerEarVelvet" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e5989b"/><stop offset="100%" stop-color="#9e4756"/></linearGradient>
+</defs>
+<ellipse cx="182" cy="188" rx="154" ry="34" fill="url(#felineCushion)" stroke="rgba(232,190,118,0.22)" stroke-width="1.2"/>
+<path d="M262,158 C306,154 324,186 284,194 C252,200 228,186 238,172" fill="none" stroke="#7d4317" stroke-width="20" stroke-linecap="round"/>
+<path d="M262,158 C306,154 324,186 284,194" fill="none" stroke="#d49352" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+<path d="M294,162 Q302,174 294,186" fill="none" stroke="#4a2409" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+<path d="M128,154 C142,102 238,98 266,144 C282,172 252,196 196,194 C154,192 120,178 128,154 Z" fill="url(#goldenCoatMain)"/>
+<path d="M174,108 Q182,126 172,142" fill="none" stroke="#592e0e" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+<path d="M202,106 Q210,126 200,144" fill="none" stroke="#592e0e" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+<path d="M228,112 Q236,132 226,148" fill="none" stroke="#592e0e" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+<path d="M150,118 C178,106 218,106 248,122" fill="none" stroke="url(#goldenCoatHighlight)" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
+<path d="M114,132 C136,126 154,144 148,168 C142,182 114,180 104,164 Z" fill="url(#warmCreamFur)"/>
+<g>
+<ellipse cx="96" cy="180" rx="24" ry="11" fill="url(#goldenCoatHighlight)" stroke="#5c2f0e" stroke-width="0.9"/>
+<line x1="88" y1="173" x2="88" y2="186" stroke="#6b3812" stroke-width="1" opacity="0.55"/><line x1="97" y1="173" x2="97" y2="187" stroke="#6b3812" stroke-width="1" opacity="0.55"/><line x1="106" y1="173" x2="106" y2="186" stroke="#6b3812" stroke-width="1" opacity="0.55"/>
+<ellipse cx="134" cy="184" rx="23" ry="11" fill="url(#warmCreamFur)" stroke="#6b3812" stroke-width="0.9"/>
+<line x1="126" y1="177" x2="126" y2="190" stroke="#784118" stroke-width="1" opacity="0.5"/><line x1="135" y1="177" x2="135" y2="191" stroke="#784118" stroke-width="1" opacity="0.5"/>
+</g>
+<g transform="translate(108,116)">
+<path d="M-38,-20 L-48,-66 L-12,-40 Z" fill="url(#goldenCoatMain)" stroke="#4d260b" stroke-width="1.2"/>
+<path d="M-35,-25 L-42,-56 L-17,-39 Z" fill="url(#innerEarVelvet)"/>
+<path d="M38,-20 L48,-66 L12,-40 Z" fill="url(#goldenCoatMain)" stroke="#4d260b" stroke-width="1.2"/>
+<path d="M35,-25 L42,-56 L17,-39 Z" fill="url(#innerEarVelvet)"/>
+<path d="M0,-40 C28,-40 48,-22 48,2 C48,26 28,38 0,38 C-28,38 -48,26 -48,2 C-48,-22 -28,-40 0,-40 Z" fill="url(#goldenCoatMain)"/>
+<ellipse cx="-20" cy="10" rx="18" ry="13" fill="url(#warmCreamFur)" opacity="0.75"/>
+<ellipse cx="20" cy="10" rx="18" ry="13" fill="url(#warmCreamFur)" opacity="0.75"/>
+<ellipse cx="0" cy="13" rx="15" ry="11" fill="url(#warmCreamFur)"/>
+<path d="M-11,-30 Q-8,-19 -11,-12" fill="none" stroke="#522a0d" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+<path d="M0,-32 Q0,-20 0,-13" fill="none" stroke="#522a0d" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+<path d="M11,-30 Q8,-19 11,-12" fill="none" stroke="#522a0d" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+<g id="felineLidsClosed"><path d="M-26,-2 Q-16,6 -6,-2" fill="none" stroke="#2d1404" stroke-width="2.8" stroke-linecap="round"/><path d="M6,-2 Q16,6 26,-2" fill="none" stroke="#2d1404" stroke-width="2.8" stroke-linecap="round"/></g>
+<g id="felineLidsRelaxed" class="hidden"><path d="M-26,1 Q-16,-7 -6,1" fill="none" stroke="#2d1404" stroke-width="3" stroke-linecap="round"/><path d="M6,1 Q16,-7 26,1" fill="none" stroke="#2d1404" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M-5,7 L5,7 L1.5,12.5 Q0,14 -1.5,12.5 Z" fill="#e5889b"/>
+<path d="M0,12.5 Q-5,18 -10,15" fill="none" stroke="#3d1c07" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M0,12.5 Q5,18 10,15" fill="none" stroke="#3d1c07" stroke-width="1.9" stroke-linecap="round"/>
+<g stroke="#fff8eb" stroke-width="1.15" stroke-linecap="round" opacity="0.72"><line x1="-26" y1="8" x2="-58" y2="2"/><line x1="-27" y1="13" x2="-60" y2="12"/><line x1="-25" y1="18" x2="-55" y2="23"/><line x1="26" y1="8" x2="58" y2="2"/><line x1="27" y1="13" x2="60" y2="12"/><line x1="25" y1="18" x2="55" y2="23"/></g>
+</g>
+</svg>
+</div>
+<p id="purrFeedback" class="text-pink-200/90 text-sm sm:text-base mt-3 font-medium">grr grr 💗✨</p>
+<button type="button" onclick="switchSubGame('gameBubu')" class="btn-luxury mt-5 px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg tracking-wide">age chaley 💖</button>
+</div>
+
+<div id="gameBubu" class="hidden luxury-panel w-full rounded-3xl p-6 sm:p-8 flex-col items-center text-center">
+<p class="text-amber-200 text-base sm:text-lg font-medium mb-3">Meri wifeyyyy apna sara gussa nikal lein 😭💖 tap karein ✨</p>
+<div class="w-full max-w-sm bg-black/65 rounded-full h-5 p-1 border border-amber-300/30 mb-2">
+<div id="bubuMeterFill" style="width:0%;" class="h-full rounded-full bg-gradient-to-r from-rose-700 via-rose-500 to-amber-300 transition-all duration-200"></div>
+</div>
+<p id="bubuMeterPercent" class="text-pink-200/85 text-xs sm:text-sm font-semibold mb-3">0%</p>
+<div onclick="handleBubuTap()" class="relative w-56 h-56 sm:w-64 sm:h-64 flex items-center justify-center cursor-pointer my-1">
+<svg id="tiedBubuSvg" viewBox="0 0 260 260" class="w-full h-full drop-shadow-[0_16px_28px_rgba(0,0,0,0.9)]">
+<defs>
+<linearGradient id="bubuFurGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8c5325"/><stop offset="60%" stop-color="#663916"/><stop offset="100%" stop-color="#422209"/></linearGradient>
+<linearGradient id="ropeCordGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c99768"/><stop offset="50%" stop-color="#f5e1c8"/><stop offset="100%" stop-color="#ad7b4e"/></linearGradient>
+</defs>
+<circle cx="82" cy="64" r="22" fill="url(#bubuFurGrad)" stroke="#381b06" stroke-width="1.8"/><circle cx="82" cy="64" r="11" fill="#bd8253"/>
+<circle cx="178" cy="64" r="22" fill="url(#bubuFurGrad)" stroke="#381b06" stroke-width="1.8"/><circle cx="178" cy="64" r="11" fill="#bd8253"/>
+<ellipse cx="130" cy="175" rx="64" ry="56" fill="url(#bubuFurGrad)" stroke="#381b06" stroke-width="1.8"/>
+<ellipse cx="130" cy="180" rx="40" ry="36" fill="#bd8253"/>
+<ellipse cx="95" cy="228" rx="22" ry="13" fill="#572f11"/><ellipse cx="165" cy="228" rx="22" ry="13" fill="#572f11"/>
+<ellipse cx="130" cy="98" rx="58" ry="48" fill="url(#bubuFurGrad)" stroke="#381b06" stroke-width="1.8"/>
+<ellipse cx="130" cy="112" rx="24" ry="18" fill="#f5e1c8"/>
+<ellipse cx="130" cy="105" rx="8" ry="5" fill="#291203"/>
+<g id="bubuEyesIdle"><circle cx="106" cy="92" r="5.5" fill="#1a0b02"/><circle cx="104" cy="90" r="1.8" fill="#ffffff"/><circle cx="154" cy="92" r="5.5" fill="#1a0b02"/><circle cx="152" cy="90" r="1.8" fill="#ffffff"/><line x1="96" y1="82" x2="112" y2="78" stroke="#291203" stroke-width="2.8" stroke-linecap="round"/><line x1="164" y1="82" x2="148" y2="78" stroke="#291203" stroke-width="2.8" stroke-linecap="round"/></g>
+<g id="bubuEyesWince" class="hidden"><path d="M98,88 L112,94 L98,98" fill="none" stroke="#1a0b02" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M162,88 L148,94 L162,98" fill="none" stroke="#1a0b02" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M122,120 Q130,115 138,120" fill="none" stroke="#291203" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="92" cy="106" rx="9" ry="5" fill="#fb7185" opacity="0.55"/><ellipse cx="168" cy="106" rx="9" ry="5" fill="#fb7185" opacity="0.55"/>
+<g stroke="#543318" stroke-width="1.4">
+<path d="M64,152 Q130,168 196,152 L194,163 Q130,179 66,163 Z" fill="url(#ropeCordGrad)"/>
+<path d="M62,175 Q130,192 198,175 L196,186 Q130,203 64,186 Z" fill="url(#ropeCordGrad)"/>
+<path d="M68,198 Q130,214 192,198 L188,208 Q130,224 72,208 Z" fill="url(#ropeCordGrad)"/>
+<circle cx="130" cy="176" r="10" fill="#e6ccb2"/>
+<path d="M124,170 L136,182 M136,170 L124,182" stroke="#754c2e" stroke-width="2.3" stroke-linecap="round"/>
+</g>
+</svg>
+</div>
+<div class="min-h-[54px] flex items-center justify-center px-2 my-2"><p id="bubuReactionOutput" class="text-pink-100 text-base sm:text-lg font-medium">Tap karein meri princess 💖</p></div>
+<button id="bubuNextBtn" type="button" onclick="goToPage(4)" class="hidden btn-luxury mt-3 px-7 py-3.5 rounded-full text-amber-100 font-semibold text-sm sm:text-base tracking-wide">Bar full hogayi meri princess 💕✨ age chaley 💖</button>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section id="page4" class="page-view flex-col items-center justify-center w-full max-w-xl mx-auto text-center relative">
+<canvas id="finaleFireworksCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+<div class="luxury-panel relative z-30 w-full rounded-3xl p-6 sm:p-8 flex flex-col items-center">
+<div id="chestClosedState" class="flex flex-col items-center py-4">
+<p class="text-amber-200 text-base sm:text-lg font-semibold mb-6">Meri princess ka aakhri surprise kholne ke liye dabao 💝✨</p>
+<div onclick="openFinaleChest()" class="chest-float cursor-pointer w-56 h-52 flex items-center justify-center">
+<svg viewBox="0 0 240 210" class="w-full h-full drop-shadow-[0_20px_40px_rgba(232,190,118,0.28)]">
+<defs>
+<linearGradient id="mahoganyChest" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#5c1223"/><stop offset="100%" stop-color="#21040b"/></linearGradient>
+<linearGradient id="antiqueGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f7df9c"/><stop offset="50%" stop-color="#d49b4b"/><stop offset="100%" stop-color="#8c5819"/></linearGradient>
+</defs>
+<rect x="30" y="95" width="180" height="88" rx="12" fill="url(#mahoganyChest)" stroke="url(#antiqueGold)" stroke-width="3.5"/>
+<rect x="52" y="95" width="14" height="88" fill="url(#antiqueGold)"/><rect x="174" y="95" width="14" height="88" fill="url(#antiqueGold)"/>
+<path d="M26,95 C26,42 214,42 214,95 Z" fill="url(#mahoganyChest)" stroke="url(#antiqueGold)" stroke-width="3.5"/>
+<rect x="52" y="56" width="14" height="39" fill="url(#antiqueGold)"/><rect x="174" y="56" width="14" height="39" fill="url(#antiqueGold)"/>
+<rect x="102" y="80" width="36" height="42" rx="8" fill="url(#antiqueGold)" stroke="#5c360c" stroke-width="1.8"/>
+<path d="M120,111 C120,111 109,102 109,95 C109,91 113,89 116,91 C118,92 120,94 120,94 C120,94 122,92 124,91 C127,89 131,91 131,95 C131,102 120,111 120,111 Z" fill="#881337"/>
+</svg>
+</div>
+<button type="button" onclick="openFinaleChest()" class="btn-luxury mt-6 px-8 py-3.5 rounded-full text-amber-100 font-semibold text-base sm:text-lg">Meri princess ka aakhri surprise kholne ke liye dabao 💝✨</button>
+</div>
+<div id="chestOpenedState" class="hidden flex-col items-center letter-card-enter w-full">
+<div class="text-3xl sm:text-4xl mb-3">💝💖✨🧿</div>
+<div class="w-full rounded-2xl p-5 sm:p-6 bg-gradient-to-b from-rose-950/75 to-black/75 border border-amber-300/40 shadow-[0_0_32px_rgba(232,190,118,0.18)] mb-5">
+<p class="font-editorial text-xl sm:text-2xl text-amber-200 font-bold leading-relaxed">Meri wifeeeeyyyyyyyyyyy meri princess meri jannu aap meri poori duniya ho 💖🧿✨ aapke hubbyyyy hamesha aapke saath hai 🫂💞</p>
+</div>
+<div class="w-full rounded-2xl p-4 sm:p-5 bg-rose-950/45 border border-amber-300/35">
+<p class="text-pink-200/80 text-xs sm:text-sm mb-1">Who loves you the most 💘✨</p>
+<p id="finalTypedAnswerDisplay" class="text-amber-200 text-lg sm:text-xl font-bold tracking-wide">Mera hubbyyyy 💖✨</p>
+</div>
+</div>
+</div>
+</section>
+
+<script>
+/* AUDIO */
+let audioCtx=null,isMuted=false,isOnCatGame=false,ambientTimer=null,lastPurrStamp=0;
+function ensureAudioContext(){
+  if(!audioCtx){const C=window.AudioContext||window.webkitAudioContext;audioCtx=new C();}
+  if(audioCtx.state==='suspended')audioCtx.resume();
+}
+function startAmbientLoop(){
+  if(ambientTimer)return;
+  const scale=[261.63,329.63,392.00,493.88,523.25,493.88,392.00,329.63];let index=0;
+  ambientTimer=setInterval(()=>{
+    if(isMuted||isOnCatGame||!audioCtx||audioCtx.state!=='running')return;
+    const now=audioCtx.currentTime,osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+    osc.type='sine';osc.frequency.setValueAtTime(scale[index%scale.length],now);
+    gain.gain.setValueAtTime(0.0001,now);gain.gain.exponentialRampToValueAtTime(0.016,now+0.12);gain.gain.exponentialRampToValueAtTime(0.0001,now+1.5);
+    osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+1.55);index++;
+  },1050);
+}
+function stopAmbientLoop(){if(ambientTimer){clearInterval(ambientTimer);ambientTimer=null;}}
+document.getElementById('soundToggle').addEventListener('click',()=>{
+  ensureAudioContext();isMuted=!isMuted;
+  document.getElementById('soundOnIcon').classList.toggle('hidden',isMuted);
+  document.getElementById('soundOffIcon').classList.toggle('hidden',!isMuted);
+  if(!isMuted&&!isOnCatGame)startAmbientLoop();else if(isMuted)stopAmbientLoop();
+});
+function playSoftChime(freq=523.25){
+  if(isMuted||isOnCatGame)return;
+  ensureAudioContext();const now=audioCtx.currentTime;
+  [1,1.25,1.5].forEach((ratio,idx)=>{
+    const osc=audioCtx.createOscillator(),gain=audioCtx.createGain(),t=now+idx*0.065;
+    osc.type='triangle';osc.frequency.setValueAtTime(freq*ratio,t);
+    gain.gain.setValueAtTime(0.0008,t);gain.gain.exponentialRampToValueAtTime(0.055,t+0.03);gain.gain.exponentialRampToValueAtTime(0.0001,t+0.6);
+    osc.connect(gain);gain.connect(audioCtx.destination);osc.start(t);osc.stop(t+0.65);
+  });
+}
+function playBubuThud(){
+  if(isMuted||isOnCatGame)return;
+  ensureAudioContext();const now=audioCtx.currentTime,osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(195,now);osc.frequency.exponentialRampToValueAtTime(340,now+0.11);osc.frequency.exponentialRampToValueAtTime(145,now+0.25);
+  gain.gain.setValueAtTime(0.11,now);gain.gain.exponentialRampToValueAtTime(0.001,now+0.27);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+0.28);
+}
+function playRealisticPurr(){
+  if(isMuted)return;
+  ensureAudioContext();const now=audioCtx.currentTime,duration=0.92;
+  const purrOsc=audioCtx.createOscillator(),pulseLfo=audioCtx.createOscillator(),pulseDepth=audioCtx.createGain(),warmFilter=audioCtx.createBiquadFilter(),envelope=audioCtx.createGain();
+  purrOsc.type='sawtooth';purrOsc.frequency.setValueAtTime(26.5,now);
+  pulseLfo.type='sine';pulseLfo.frequency.setValueAtTime(23,now);pulseDepth.gain.setValueAtTime(14,now);
+  warmFilter.type='lowpass';warmFilter.frequency.setValueAtTime(155,now);warmFilter.Q.setValueAtTime(1.4,now);
+  envelope.gain.setValueAtTime(0.0008,now);envelope.gain.linearRampToValueAtTime(0.16,now+0.14);envelope.gain.setValueAtTime(0.15,now+duration-0.22);envelope.gain.exponentialRampToValueAtTime(0.0008,now+duration);
+  pulseLfo.connect(pulseDepth);pulseDepth.connect(purrOsc.frequency);purrOsc.connect(warmFilter);warmFilter.connect(envelope);envelope.connect(audioCtx.destination);
+  purrOsc.start(now);pulseLfo.start(now);purrOsc.stop(now+duration);pulseLfo.stop(now+duration);
+}
+
+/* NAVIGATION */
+function goToPage(n){
+  ensureAudioContext();isOnCatGame=false;if(!isMuted)startAmbientLoop();
+  playSoftChime(440+n*55);
+  document.querySelectorAll('.page-view').forEach(v=>v.classList.remove('active'));
+  const target=document.getElementById('page'+n);
+  setTimeout(()=>{target.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(n===2)runButterflySequence();},80);
+}
+
+/* PAGE 1 */
+let isEnvelopeOpen=false;
+function openEnvelope(){
+  if(isEnvelopeOpen)return;isEnvelopeOpen=true;
+  ensureAudioContext();if(!isMuted)startAmbientLoop();playSoftChime(523.25);
+  document.getElementById('envelopeShell').classList.add('is-open');
+  setTimeout(()=>{
+    document.getElementById('envelopeStage').classList.add('hidden');
+    const l=document.getElementById('letterStage');l.classList.remove('hidden');l.classList.add('flex');
+  },820);
+}
+
+/* PAGE 2 */
+let butterflySeqTimers=[];
+function runButterflySequence(){
+  butterflySeqTimers.forEach(t=>clearTimeout(t));butterflySeqTimers=[];
+  const b=document.getElementById('butterflyNode'),rt=document.getElementById('butterflyRevealText');
+  b.classList.remove('perched-flutter');b.style.top='12px';b.style.left='50%';b.style.transform='translateX(-50%) scale(1.12)';
+  rt.classList.remove('opacity-100');rt.classList.add('opacity-0');
+  const t1=setTimeout(()=>{rt.classList.remove('opacity-0');rt.classList.add('opacity-100');playSoftChime(659.25);},1500);
+  const t2=setTimeout(()=>{b.style.top='110px';b.style.left='54%';b.style.transform='translateX(-50%) scale(0.84) rotate(-12deg)';},3100);
+  const t3=setTimeout(()=>{b.classList.add('perched-flutter');},5000);
+  butterflySeqTimers.push(t1,t2,t3);
+}
+function reFlutterButterfly(){
+  playSoftChime(783.99);
+  const b=document.getElementById('butterflyNode');
+  b.classList.remove('perched-flutter');
+  b.style.transform='translateX(-50%) scale(1.04) translateY(-14px) rotate(6deg)';
+  setTimeout(()=>{b.style.transform='translateX(-50%) scale(0.84) rotate(-12deg)';setTimeout(()=>b.classList.add('perched-flutter'),600);},850);
+}
+
+/* PAGE 3 SWITCHER */
+function switchSubGame(id){
+  isOnCatGame=(id==='gameCat');
+  if(isOnCatGame)stopAmbientLoop();else if(!isMuted){startAmbientLoop();playSoftChime(600);}
+  ['gameGifts','gameQuiz','gameCat','gameBubu'].forEach(i=>{const el=document.getElementById(i);el.classList.add('hidden');el.classList.remove('flex');});
+  const a=document.getElementById(id);a.classList.remove('hidden');a.classList.add('flex');
+}
+
+/* GAME 1 */
+const giftOpenedFlags=[false,false,false,false];
+function revealGift(idx){
+  if(giftOpenedFlags[idx])return;giftOpenedFlags[idx]=true;
+  playSoftChime(520+idx*80);
+  const box=document.getElementById('giftItem'+idx);
+  box.classList.add('border-amber-300/75','bg-rose-950/65');
+  box.querySelector('.gift-front').classList.add('hidden');
+  box.querySelector('.gift-back').classList.remove('hidden');
+  const c=giftOpenedFlags.filter(Boolean).length;
+  document.getElementById('giftProgressLabel').textContent=`${c} / 4 💝`;
+  if(c===4)setTimeout(()=>{playSoftChime(783.99);document.getElementById('giftsNextBtn').classList.remove('hidden');},350);
+}
+
+/* GAME 2 */
+const quizQuestions=[
+  {prompt:'Who is the most perfect person in this world',choices:['Me','ofc me','yes ik me']},
+  {prompt:'Who is the best wifeeyyy in the world',choices:['Me','ofc me','yes ik me']},
+  {prompt:'Who is the most caring person in this world',choices:['Me','ofc me','yes ik me']},
+  {prompt:'Mommy mujhe dudu roz pilaye gi',choices:['dudu sirf mere hubby ka hai yes everyday','dudu sirf mere hubby ka hai ofc everyday','dudu sirf mere hubby ka hai yuppss everyday']},
+  {prompt:'Who is the most prettiest person in this world',choices:['Me','ofc me','yes ik me']}
+];
+const chosenQuizAnswers=new Array(quizQuestions.length).fill(null);
+let customLoveAnswer='';
+function buildQuizUI(){
+  const container=document.getElementById('quizList');container.innerHTML='';
+  quizQuestions.forEach((q,qi)=>{
+    const block=document.createElement('div');
+    block.className='rounded-2xl p-4 bg-black/45 border border-amber-300/20 text-left';
+    const t=document.createElement('p');t.className='text-amber-200 font-semibold text-sm sm:text-base mb-3';t.textContent=`${q.prompt} 💖`;block.appendChild(t);
+    const grp=document.createElement('div');grp.className='flex flex-col gap-2';
+    q.choices.forEach(label=>{
+      const btn=document.createElement('button');btn.type='button';btn.textContent=label;
+      btn.className='quiz-choice w-full text-left px-4 py-2.5 rounded-xl text-xs sm:text-sm bg-rose-950/55 border border-amber-300/15 text-pink-100 hover:border-amber-300/50 transition';
+      btn.onclick=()=>{
+        playSoftChime(587.33);chosenQuizAnswers[qi]=label;
+        grp.querySelectorAll('.quiz-choice').forEach(el=>{
+          el.classList.remove('bg-rose-800/80','border-amber-300','text-amber-100','font-semibold');
+          el.classList.add('bg-rose-950/55','border-amber-300/15','text-pink-100');
+        });
+        btn.classList.remove('bg-rose-950/55','border-amber-300/15','text-pink-100');
+        btn.classList.add('bg-rose-800/80','border-amber-300','text-amber-100','font-semibold');
+        evaluateQuizReady();
+      };
+      grp.appendChild(btn);
+    });
+    block.appendChild(grp);container.appendChild(block);
+  });
+  const typed=document.createElement('div');
+  typed.className='rounded-2xl p-4 bg-black/45 border border-amber-300/35 text-left';
+  typed.innerHTML=`<p class="text-amber-200 font-semibold text-sm sm:text-base mb-2.5">Who loves you the most 💘✨</p><input id="whoLovesInput" type="text" placeholder="khud type kere" class="w-full px-4 py-3 rounded-xl bg-rose-950/70 border border-amber-300/35 text-amber-100 placeholder-pink-200/55 text-sm sm:text-base focus:outline-none focus:border-amber-300" />`;
+  container.appendChild(typed);
+  document.getElementById('whoLovesInput').addEventListener('input',ev=>{customLoveAnswer=ev.target.value.trim();evaluateQuizReady();});
+}
+function evaluateQuizReady(){
+  const ok=chosenQuizAnswers.every(v=>v!==null)&&customLoveAnswer.length>0;
+  document.getElementById('quizNextBtn').classList.toggle('hidden',!ok);
+}
+buildQuizUI();
+
+/* GAME 3 */
+const catPetSurface=document.getElementById('catPetSurface'),lifelikeCatSvg=document.getElementById('lifelikeCatSvg'),catLocalGlow=document.getElementById('catLocalGlow');
+let catRelaxTimer=null;
+function strokeOrTapCat(cx,cy){
+  const now=Date.now();
+  if(now-lastPurrStamp>520){lastPurrStamp=now;playRealisticPurr();}
+  lifelikeCatSvg.classList.remove('feline-rest');lifelikeCatSvg.classList.add('feline-purr');
+  document.getElementById('felineLidsClosed').classList.add('hidden');
+  document.getElementById('felineLidsRelaxed').classList.remove('hidden');
+  document.getElementById('purrFeedback').textContent='grr grr 🫠💖✨';
+  if(cx&&cy){
+    const r=catPetSurface.getBoundingClientRect(),h=document.createElement('span'),marks=['💗','✨','💕'];
+    h.textContent=marks[Math.floor(Math.random()*marks.length)];
+    Object.assign(h.style,{position:'absolute',left:(cx-r.left)+'px',top:(cy-r.top)+'px',fontSize:'16px',pointerEvents:'none',transition:'transform 0.8s ease-out, opacity 0.8s ease-out'});
+    catLocalGlow.appendChild(h);
+    requestAnimationFrame(()=>{h.style.transform=`translate(${(Math.random()-0.5)*28}px, -32px) scale(1.15)`;h.style.opacity='0';});
+    setTimeout(()=>h.remove(),820);
+  }
+  clearTimeout(catRelaxTimer);
+  catRelaxTimer=setTimeout(()=>{
+    lifelikeCatSvg.classList.remove('feline-purr');lifelikeCatSvg.classList.add('feline-rest');
+    document.getElementById('felineLidsRelaxed').classList.add('hidden');
+    document.getElementById('felineLidsClosed').classList.remove('hidden');
+  },950);
+}
+catPetSurface.addEventListener('pointerdown',e=>strokeOrTapCat(e.clientX,e.clientY));
+catPetSurface.addEventListener('pointermove',e=>{if(e.buttons>0||e.pointerType==='touch')strokeOrTapCat(e.clientX,e.clientY);});
+
+/* GAME 4 */
+let bubuFillLevel=0,bubuCycleIndex=0;
+const bubuLines=['Areyyy meri princess itna zor se 😭💖','Jannu haath halka rakho rassi me bandha hu 🫠💖','Meri wifeyyyy ka sara gussa aaj mujh per hi nikle ga 😭💘','Ahhhh bas ker do meri jaan maan gaya 🫡💓'];
+function handleBubuTap(){
+  playBubuThud();
+  const svg=document.getElementById('tiedBubuSvg');
+  svg.classList.remove('bubu-impact');void svg.offsetWidth;svg.classList.add('bubu-impact');
+  document.getElementById('bubuEyesIdle').classList.add('hidden');
+  document.getElementById('bubuEyesWince').classList.remove('hidden');
+  setTimeout(()=>{document.getElementById('bubuEyesWince').classList.add('hidden');document.getElementById('bubuEyesIdle').classList.remove('hidden');},300);
+  document.getElementById('bubuReactionOutput').textContent=bubuLines[bubuCycleIndex%bubuLines.length];
+  bubuCycleIndex++;
+  if(bubuFillLevel<100){
+    bubuFillLevel=Math.min(100,bubuFillLevel+12.5);
+    document.getElementById('bubuMeterFill').style.width=bubuFillLevel+'%';
+    document.getElementById('bubuMeterPercent').textContent=Math.round(bubuFillLevel)+'%';
+    if(bubuFillLevel>=100){playSoftChime(783.99);document.getElementById('bubuNextBtn').classList.remove('hidden');}
+  }
+}
+
+/* PAGE 4 */
+function openFinaleChest(){
+  playSoftChime(523.25);setTimeout(()=>playSoftChime(659.25),220);setTimeout(()=>playSoftChime(783.99),440);
+  document.getElementById('chestClosedState').classList.add('hidden');
+  const o=document.getElementById('chestOpenedState');o.classList.remove('hidden');o.classList.add('flex');
+  document.getElementById('finalTypedAnswerDisplay').textContent=customLoveAnswer||'Mera hubbyyyy 💖✨';
+  triggerFinaleFireworks();
+}
+function triggerFinaleFireworks(){
+  const canvas=document.getElementById('finaleFireworksCanvas'),ctx=canvas.getContext('2d');
+  canvas.width=window.innerWidth;canvas.height=window.innerHeight;
+  window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=window.innerHeight;});
+  const sparks=[],palette=['#e8be76','#f43f5e','#fb7185','#c084fc','#38bdf8','#fde68a'];
+  const marks=['💕','💓','💝','🫡','💖','💋','✨','💞','💘','🩷','💗','🫀','🫠','🧿','🫂','😭'];
+  function burstAt(x,y){
+    for(let i=0;i<40;i++){
+      const th=(Math.PI*2*i)/40+(Math.random()-0.5)*0.25,v=2.2+Math.random()*4.4;
+      sparks.push({x,y,vx:Math.cos(th)*v,vy:Math.sin(th)*v,alpha:1,color:palette[Math.floor(Math.random()*palette.length)],mark:i%7===0?marks[Math.floor(Math.random()*marks.length)]:null,radius:2.8+Math.random()*2.2});
+    }
+  }
+  burstAt(canvas.width*0.28,canvas.height*0.28);burstAt(canvas.width*0.72,canvas.height*0.26);
+  setTimeout(()=>burstAt(canvas.width*0.5,canvas.height*0.2),400);
+  const wave=setInterval(()=>burstAt(canvas.width*(0.2+Math.random()*0.6),canvas.height*(0.16+Math.random()*0.3)),1150);
+  setTimeout(()=>clearInterval(wave),8500);
+  function renderFrame(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    for(let i=sparks.length-1;i>=0;i--){
+      const s=sparks[i];s.x+=s.vx;s.y+=s.vy;s.vy+=0.045;s.alpha-=0.013;
+      if(s.alpha<=0){sparks.splice(i,1);continue;}
+      ctx.save();ctx.globalAlpha=s.alpha;
+      if(s.mark){ctx.font='19px sans-serif';ctx.fillText(s.mark,s.x,s.y);}
+      else{ctx.beginPath();ctx.arc(s.x,s.y,s.radius,0,Math.PI*2);ctx.fillStyle=s.color;ctx.fill();}
+      ctx.restore();
+    }
+    requestAnimationFrame(renderFrame);
+  }
+  renderFrame();
+}
+</script>
+</body>
+</html>
